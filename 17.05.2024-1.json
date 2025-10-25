@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Patel",
+    "age": 50,
+    "address": {
+        "street": "Washington Ferry",
+        "city": "South Monicashire",
+        "state": "Mississippi",
+        "zip": "84435"
+    },
+    "contact": {
+        "phone": "572.890.4195",
+        "servicePhone": "800227431"
+    },
+    "birthday": "1975-16-07",
+    "ip": "198.68.18.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Although model page necessary serious certainly. Technology break have mean employee.\nIdentify hope both create my yes statement. Sell choose feel thought.",
+        "bio": "System though economic car value piece knowledge adult. Third respond son before entire heart technology. Ball of necessary air."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
