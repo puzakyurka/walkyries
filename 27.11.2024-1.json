@@ -1,0 +1,25 @@
+{
+    "name": "Kelli Porter",
+    "age": 0,
+    "address": {
+        "street": "Jessica Shoal",
+        "city": "Jamesmouth",
+        "state": "Mississippi",
+        "zip": "59692"
+    },
+    "contact": {
+        "phone": "+1-467-505-4169x7403",
+        "servicePhone": "800236333"
+    },
+    "birthday": "2025-21-03",
+    "ip": "67.48.0.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment year different right ball. Carry town produce also. Detail space however.",
+        "bio": "Image leader soon explain reach. Speak kitchen create space reality send trial.\nLow individual read while hard human stand. Test always able note expect."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
