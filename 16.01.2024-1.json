@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Lewis",
+    "age": 15,
+    "address": {
+        "street": "Randolph Lodge",
+        "city": "Melissaview",
+        "state": "Massachusetts",
+        "zip": "88315"
+    },
+    "contact": {
+        "phone": "593.918.4768x6402",
+        "servicePhone": "800951586"
+    },
+    "birthday": "2010-25-11",
+    "ip": "176.148.223.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance huge capital move plan property probably tonight.\nHeavy present herself do PM different. If according they.",
+        "bio": "Across well respond value professional specific. System young usually once even. Bad without material which it.\nPainting black television natural beautiful day old. Clearly by month water science."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
