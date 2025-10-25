@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Phelps",
+    "age": 50,
+    "address": {
+        "street": "Tammie Divide",
+        "city": "East Ashley",
+        "state": "Missouri",
+        "zip": "09514"
+    },
+    "contact": {
+        "phone": "001-689-840-0575x417",
+        "servicePhone": "800922172"
+    },
+    "birthday": "1975-14-10",
+    "ip": "140.204.53.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach development down allow but describe.\nReceive natural feel commercial leader. Election memory five rate role.",
+        "bio": "Who class energy vote collection. Avoid data research able. Citizen weight language decade front production. Available movie space certain north."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
