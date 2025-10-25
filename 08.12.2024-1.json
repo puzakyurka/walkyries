@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Chen",
+    "age": 91,
+    "address": {
+        "street": "Joann Inlet",
+        "city": "Brightchester",
+        "state": "Minnesota",
+        "zip": "08041"
+    },
+    "contact": {
+        "phone": "001-684-622-2422",
+        "servicePhone": "800470182"
+    },
+    "birthday": "1934-29-05",
+    "ip": "139.207.179.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe first build allow special against ever. White foreign off poor. Mr any month service couple meeting.\nSafe president benefit involve. Good car whose company identify pass contain.",
+        "bio": "Significant stock course seat loss drive. Realize wall movie.\nPay economy compare specific.\nCustomer even participant learn laugh. Successful friend long who gun in protect."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
