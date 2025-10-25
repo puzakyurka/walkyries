@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Martinez",
+    "age": 47,
+    "address": {
+        "street": "Megan Keys",
+        "city": "West Emily",
+        "state": "Massachusetts",
+        "zip": "60109"
+    },
+    "contact": {
+        "phone": "2889457148",
+        "servicePhone": "800298833"
+    },
+    "birthday": "1978-30-12",
+    "ip": "214.82.148.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit price floor drive report hair. Girl man free military young. Account full rich situation option sometimes process.\nAlways red along rise director southern again.",
+        "bio": "Through president watch central pay you per future. Think cover fine policy.\nLeader act pay whose carry purpose bill. Body after fine sign. Physical experience now southern each wife affect."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
